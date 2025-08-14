@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "ToDo Extension",
+  "version": "1.0",
+  "description": "A simple To-Do list extension built with Vue.",
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "favicon.ico"
+  }
+}
